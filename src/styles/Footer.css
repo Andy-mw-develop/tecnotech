@@ -1,0 +1,28 @@
+.footer {
+  background: #0a0a0a;
+  border-top: 1px solid #222;
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.footer__brand {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.footer__brand-icon {
+  font-size: 1.2rem;
+}
+
+.footer__brand-name {
+  color: #fff;
+  font-weight: 700;
+}
+
+.footer__copy {
+  color: #444;
+  font-size: 0.85rem;
+}
